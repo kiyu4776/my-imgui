@@ -1,0 +1,9 @@
+Package: com.main.kiyu4776.imgui
+Name: model
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Description: An awesome MobileSubstrate tweak!
+Maintainer: a
+Author: a
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
